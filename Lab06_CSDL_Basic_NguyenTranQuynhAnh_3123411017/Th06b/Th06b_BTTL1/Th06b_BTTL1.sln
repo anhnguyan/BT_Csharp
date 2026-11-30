@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Th06b_BTTL1", "Th06b_BTTL1\Th06b_BTTL1.csproj", "{D76A0731-931C-49D2-A89E-A1A71BA30335}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D76A0731-931C-49D2-A89E-A1A71BA30335}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D76A0731-931C-49D2-A89E-A1A71BA30335}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D76A0731-931C-49D2-A89E-A1A71BA30335}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D76A0731-931C-49D2-A89E-A1A71BA30335}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5218B263-A942-4E28-B13E-CBE20AF5AC48}
+	EndGlobalSection
+EndGlobal
